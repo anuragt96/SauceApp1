@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","742","Verify that user should be able to move to the URL","chromium","Tue Nov 11 00:50:20 IST 2025","passed","Tue Nov 11 00:50:20 IST 2025","Verify all the scenarios on the sauce labs website (only positive)","login.spec.js","",""
+"","787","Verify that user is able to login with valid credentials","chromium","Tue Nov 11 00:50:21 IST 2025","passed","Tue Nov 11 00:50:21 IST 2025","Verify all the scenarios on the sauce labs website (only positive)","login.spec.js","",""
