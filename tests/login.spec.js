@@ -16,7 +16,7 @@ test.describe('Verify all the scenarios on the sauce labs website (only positive
     
         // let lp = new LoginPage(page); 
         await lp.goToURL();
-
+        
         await expect(page).toHaveTitle('Swag Labs');
         await expect(page).toHaveURL('https://www.saucedemo.com/');
     });
